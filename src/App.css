@@ -1,0 +1,125 @@
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background: #0f172a;
+  margin: 0;
+  color: #e2e8f0;
+}
+
+/* Layout */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* Title */
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 32px;
+  font-weight: 600;
+  color: #f8fafc;
+}
+
+/* Input */
+.inputBox {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.inputBox input {
+  flex: 1;
+  padding: 14px;
+  font-size: 15px;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  background: #1e293b;
+  color: white;
+  outline: none;
+}
+
+.inputBox input::placeholder {
+  color: #94a3b8;
+}
+
+.inputBox button {
+  padding: 14px 22px;
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.inputBox button:hover {
+  opacity: 0.9;
+}
+
+.inputBox button:disabled {
+  background: #475569;
+  cursor: not-allowed;
+}
+
+/* Output Card */
+.outputBox {
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 16px;
+  min-height: 300px;
+  line-height: 1.8;
+  font-size: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* 🔥 MARKDOWN FIX (MOST IMPORTANT PART) */
+
+.outputBox h1 {
+  font-size: 28px;
+  margin: 20px 0;
+  color: #f1f5f9;
+}
+
+.outputBox h2 {
+  font-size: 24px;
+  margin: 18px 0;
+  color: #e2e8f0;
+}
+
+.outputBox h3 {
+  font-size: 20px;
+  margin: 16px 0;
+  color: #cbd5f5;
+}
+
+.outputBox p {
+  margin: 14px 0;
+  color: #cbd5e1;
+}
+
+.outputBox ul {
+  margin: 12px 0 12px 20px;
+}
+
+.outputBox li {
+  margin-bottom: 8px;
+}
+
+.outputBox strong {
+  color: #f8fafc;
+}
+
+/* Images */
+.outputBox img {
+  max-width: 100%;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+/* Loading */
+.loading {
+  color: #94a3b8;
+  font-style: italic;
+  text-align: center;
+}
